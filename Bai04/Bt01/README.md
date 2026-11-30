@@ -76,8 +76,11 @@ Các bước triển khai:
 
 ### Kết quả triển khai
 
-**Link ứng dụng:** [Dán đường link Render sau khi triển khai thành công]
+**Link ứng dụng:[** [Dán đường link Render sau khi triển khai thành công]](https://nodejs-y5no.onrender.com/)
 
-**Hình ảnh:** `images/render-deploy.png`
+**Hình ảnh:
+
+<img width="1520" height="787" alt="image" src="https://github.com/user-attachments/assets/40901dd4-dd29-4a31-baf6-36240e27bb4f" />
+
 
 
