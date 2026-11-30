@@ -76,9 +76,7 @@ Các bước triển khai:
 
 ### Kết quả triển khai
 
-**Link ứng dụng:
-
-https://nodejs-y5no.onrender.com
+**Link ứng dụng: https://nodejs-y5no.onrender.com
 
 **Hình ảnh:
 
