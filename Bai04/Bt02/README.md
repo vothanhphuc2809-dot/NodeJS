@@ -86,33 +86,17 @@ Lệnh chạy chương trình :
 | Start Command | npm start |
 | Instance Type | Free |
 
-## 3. Hình ảnh triển khai
-
-### Đăng nhập Render
-
-![DangNhapRender](images/16_DangNhapRender.png)
-
-### Kết nối GitHub
-
-![KetNoiGithub](images/17_KetNoiGithub.png)
-
-### Cấu hình Render
-
-![CauHinhRender](images/18_CauHinhRender.png)
-
-### Triển khai thành công
-
-![DeployThanhCong](images/19_DeployThanhCong.png)
+## 3. Hình ảnh minh họa
 
 ### Giao diện website trên Free Host
 
-![GiaoDienFreeHost](images/20_GiaoDienFreeHost.png)
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/95781870-ba61-4c5d-8f8e-8b2b774b2e7e" />
 
 ## 4. Link ứng dụng
 
 - Localhost: [http://localhost:3000/products](http://localhost:3000/products)
-- Free Host: Dán link Render tại đây.
-
+- Free Host:  https://nodejs-1-27ll.onrender.com
+  
 ## 5. Kết luận
 
 Website TECH STORE đáp ứng đầy đủ 6 yêu cầu
