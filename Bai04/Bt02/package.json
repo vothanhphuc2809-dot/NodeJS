@@ -1,0 +1,19 @@
+{
+  "name": "tech-store",
+  "version": "1.0.0",
+  "description": "Website tra cuu san pham bang Express",
+  "main": "bai02.js",
+  "scripts": {
+    "start": "node bai02.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "products"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
