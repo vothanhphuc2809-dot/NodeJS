@@ -86,12 +86,32 @@ Lệnh chạy chương trình :
 | Start Command | npm start |
 | Instance Type | Free |
 
-## 3. Hình ảnh minh họa
+## 3. Hình ảnh triển khai
 
-### Giao diện website trên Free Host
+### 3.1. Đăng nhập Render
 
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/95781870-ba61-4c5d-8f8e-8b2b774b2e7e" />
+<img width="1404" height="743" alt="image" src="https://github.com/user-attachments/assets/570ffd0d-9474-470f-9f86-e16c4074207b" />
 
+### 3.2. Kết nối repository GitHub
+
+<img width="1527" height="647" alt="image" src="https://github.com/user-attachments/assets/1c5bc0ea-f6b8-4f90-bd68-5d5e31d34c90" />
+
+### 3.3. Cấu hình triển khai Web Service
+
+<img width="974" height="694" alt="image" src="https://github.com/user-attachments/assets/40b72e68-d2b8-4cf2-a8db-50b2f323ef1a" />
+
+### 3.4. Triển khai ứng dụng thành công
+
+<img width="565" height="195" alt="image" src="https://github.com/user-attachments/assets/045dd054-7514-43e1-9f14-35d159cf1a5c" />
+
+### 3.5. Kết quả website trên Free Host
+
+<img width="1600" height="900" alt="Giao diện TECH STORE" src="https://github.com/user-attachments/assets/95781870-ba61-4c5d-8f8e-8b2b774b2e7e" />
+
+## 4. Đường link ứng dụng
+
+- Localhost: http://localhost:3000/products
+- Free Host: Dán link Render tại đây.
 ## 4. Link ứng dụng
 
 - Localhost: [http://localhost:3000/products](http://localhost:3000/products)
