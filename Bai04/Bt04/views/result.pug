@@ -1,0 +1,42 @@
+doctype html
+html(lang="vi")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport" content="width=device-width, initial-scale=1.0")
+        title Ket qua hoc tap
+        link(rel="stylesheet" href="/css/style.css")
+
+    body
+        .container
+            .header
+                h1 KET QUA HOC TAP
+                p Thong tin diem va xep loai sinh vien
+
+            .card.result-card
+                h2 Thong tin sinh vien
+
+                .result-row
+                    span Ho va ten:
+                    strong= fullname
+
+                .result-row
+                    span Diem thuong xuyen:
+                    strong= regular
+
+                .result-row
+                    span Diem giua ky:
+                    strong= midterm
+
+                .result-row
+                    span Diem cuoi ky:
+                    strong= final
+
+                .result-row
+                    span Diem trung binh:
+                    strong.average= average
+
+                .classification
+                    h2 Xep loai hoc tap
+                    h1= classification
+
+                a.button(href="/") QUAY LAI NHAP DIEM

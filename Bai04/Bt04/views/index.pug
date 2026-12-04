@@ -1,0 +1,76 @@
+doctype html
+html(lang="vi")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport" content="width=device-width, initial-scale=1.0")
+        title Tinh diem sinh vien
+        link(rel="stylesheet" href="/css/style.css")
+
+    body
+        .container
+            .header
+                h1 STUDENT GRADE CALCULATOR
+                p He thong tinh diem va xep loai hoc tap
+
+            .card
+                h2 Nhap thong tin sinh vien
+
+                if error
+                    .error= error
+
+                form(action="/calculate" method="POST")
+                    .form-group
+                        label(for="fullname") Ho va ten sinh vien
+                        input(
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Nhap ho va ten"
+                            value=oldData.fullname || ""
+                            required
+                        )
+
+                    .form-group
+                        label(for="regular") Diem thuong xuyen (20%)
+                        input(
+                            type="number"
+                            id="regular"
+                            name="regular"
+                            min="0"
+                            max="10"
+                            step="0.1"
+                            placeholder="Nhap diem tu 0 den 10"
+                            required
+                        )
+
+                    .form-group
+                        label(for="midterm") Diem giua ky (30%)
+                        input(
+                            type="number"
+                            id="midterm"
+                            name="midterm"
+                            min="0"
+                            max="10"
+                            step="0.1"
+                            placeholder="Nhap diem tu 0 den 10"
+                            required
+                        )
+
+                    .form-group
+                        label(for="final") Diem cuoi ky (50%)
+                        input(
+                            type="number"
+                            id="final"
+                            name="final"
+                            min="0"
+                            max="10"
+                            step="0.1"
+                            placeholder="Nhap diem tu 0 den 10"
+                            required
+                        )
+
+                    button(type="submit") TINH DIEM
+
+                .note
+                    p Cong thuc:
+                    p Diem trung binh = (Diem TX x 20%) + (Diem GK x 30%) + (Diem CK x 50%)
