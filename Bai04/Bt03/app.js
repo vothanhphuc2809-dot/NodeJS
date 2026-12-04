@@ -1,12 +1,14 @@
 const express = require('express');
 const path = require('path');
 
+const app = express();
+
+const PORT = process.env.PORT || 3000;
+
+const ADMIN_CODE = process.env.ADMIN_CODE || '123456';
 
 app.use(express.static(path.join(__dirname, 'public')));
 
-const app = express();
-const PORT = process.env.PORT || 3000;
-const ADMIN_CODE = process.env.ADMIN_CODE || '123456';
 
 let requestCount = 0;
 let requestLogs = [];
