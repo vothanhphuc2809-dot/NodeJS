@@ -34,6 +34,11 @@ Truy cập:
   
 http://localhost:3000/books
 
+### Hình ảnh kết quả
+- Ảnh 1: Cấu trúc thư mục.
+
+  <img width="358" height="236" alt="image" src="https://github.com/user-attachments/assets/1e0435cd-2871-4a87-b9a2-982c6f4d3530" />
+
 ## 5. Kết quả chạy trên localhost
 - Ảnh 1: Cấu trúc thư mục MVC.
 - Ảnh 2: Danh sách sách.
