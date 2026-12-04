@@ -26,7 +26,7 @@ Lệnh chạy chương trình:
 
 <img width="697" height="54" alt="image" src="https://github.com/user-attachments/assets/e987c8e1-14af-4a4d-abfe-5cb3e1608693" />
 
-Sau khi chạy lệnh xong sẽ xuát hiện :
+Sau khi chạy lệnh xong sẽ xuất hiện :
 
 <img width="424" height="27" alt="image" src="https://github.com/user-attachments/assets/51a8d90e-0ccb-48c4-8327-66f84e44fb94" />
 
