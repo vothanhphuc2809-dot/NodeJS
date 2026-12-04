@@ -1,0 +1,33 @@
+extends layout
+
+block content
+    .card
+        h2 Chi tiet sach
+
+        .detail-row
+            span Ma sach:
+            strong= book.id
+
+        .detail-row
+            span Ten sach:
+            strong= book.name
+
+        .detail-row
+            span Tac gia:
+            strong= book.author
+
+        .detail-row
+            span The loai:
+            strong= book.category
+
+        .detail-row
+            span Nam xuat ban:
+            strong= book.year
+
+        .detail-row
+            span So luong:
+            strong= book.quantity
+
+        .actions
+            a.btn-edit(href=`/books/edit/${book.id}`) Cap nhat
+            a.btn-secondary(href="/books") Quay lai

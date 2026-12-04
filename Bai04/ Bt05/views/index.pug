@@ -1,0 +1,48 @@
+extends layout
+
+block content
+    .toolbar
+        h2 Danh sach sach
+
+        a.btn(href="/books/add") + Them sach moi
+
+    form.search(action="/books" method="GET")
+        input(
+            type="text"
+            name="keyword"
+            placeholder="Tim theo ma, ten, tac gia, the loai..."
+            value=keyword
+        )
+        button(type="submit") Tim kiem
+        a.btn-secondary(href="/books") Lam moi
+
+    p.total Tong so sach: #{books.length}
+
+    if books.length
+        .table-wrapper
+            table
+                thead
+                    tr
+                        th Ma sach
+                        th Ten sach
+                        th Tac gia
+                        th The loai
+                        th Nam XB
+                        th So luong
+                        th Thao tac
+                tbody
+                    each book in books
+                        tr
+                            td= book.id
+                            td= book.name
+                            td= book.author
+                            td= book.category
+                            td= book.year
+                            td= book.quantity
+                            td.actions
+                                a.btn-small(href=`/books/${book.id}`) Chi tiet
+                                a.btn-edit(href=`/books/edit/${book.id}`) Sua
+                                form(action=`/books/delete/${book.id}` method="POST" onsubmit="return confirm('Ban co chac muon xoa sach nay?')")
+                                    button.btn-delete(type="submit") Xoa
+    else
+        p.empty Khong tim thay sach phu hop.

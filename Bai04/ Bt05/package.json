@@ -1,0 +1,14 @@
+{
+  "name": "book-management",
+  "version": "1.0.0",
+  "description": "Ung dung quan ly sach theo mo hinh MVC",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pug": "^3.0.3"
+  }
+}
