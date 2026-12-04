@@ -43,7 +43,7 @@
 
 ### Đường link ứng dụng
 
-- Render: Dán link ứng dụng đã triển khai thành công.
+- Render: https://nodejs-3-agkk.onrender.com
 
 ### Hình ảnh triển khai
 - Ảnh 5: Repository GitHub.
@@ -51,6 +51,9 @@
   <img width="1562" height="742" alt="image" src="https://github.com/user-attachments/assets/4b39343b-527d-4821-bd98-e9c950231c7a" />
 
 - Ảnh 6: Render triển khai thành công.
+
+  <img width="1585" height="738" alt="image" src="https://github.com/user-attachments/assets/547a9167-f289-44a1-8b2d-f926630d3af7" />
+
 
   
 
