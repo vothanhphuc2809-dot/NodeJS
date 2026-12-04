@@ -1,0 +1,14 @@
+{
+  "name": "student-grade-calculator",
+  "version": "1.0.0",
+  "description": "Ung dung tinh diem va xep loai hoc tap",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pug": "^3.0.3"
+  }
+}
