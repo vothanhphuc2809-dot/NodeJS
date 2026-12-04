@@ -1,12 +1,18 @@
 {
   "name": "bt03",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "News Portal - He thong tin tuc va quan tri",
+  "main": "app.js",
   "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": [
+    "nodejs",
+    "express",
+    "news-portal"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
