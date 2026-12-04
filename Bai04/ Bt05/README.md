@@ -62,11 +62,30 @@ Ghi nhận phản hồi và thực hiện cải tiến.
 
 <img width="342" height="408" alt="image" src="https://github.com/user-attachments/assets/0eb92091-e8a5-4e71-bda4-a0dfa9a7b83e" />
 
-## 7. GitHub và Hosting
+## 2. Triển khai trên Free Hosting
 
-- Hosting: [Link ứng dụng nếu triển khai]
+- Hosting: Render.
+- Đưa mã nguồn lên GitHub.
+- Kết nối GitHub với Render.
+- Build Command: `npm install`.
+- Start Command: `npm start`.
+- Cập nhật mã nguồn bằng GitHub và kiểm tra Render triển khai phiên bản mới.
 
-## 8. Cải tiến sản phẩm
+### Đường link ứng dụng
+
+- Render: https://nodejs-3-agkk.onrender.com
+
+### Hình ảnh triển khai
+- Ảnh 5: Repository GitHub.
+
+ <img width="1580" height="756" alt="image" src="https://github.com/user-attachments/assets/b11cefa1-ba71-41f2-be2f-1982c5fd9927" />
+
+
+- Ảnh 6: Render triển khai thành công.
+
+  <img width="1585" height="738" alt="image" src="https://github.com/user-attachments/assets/547a9167-f289-44a1-8b2d-f926630d3af7" />
+
+## 3. Cải tiến sản phẩm
 Cập nhật giao diện và chức năng dựa trên
 phản hồi của người kiểm thử.
 
