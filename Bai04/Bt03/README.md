@@ -117,6 +117,10 @@ Mã truy cập quản trị giả lập: 123456
 
 ### 9.2. Link website Hosting trên render
 
+https://nodejs-2-0qmg.onrender.com
+
+## hình ảnh minh họa chạy thành công trên render
+
 <img width="1600" height="816" alt="image" src="https://github.com/user-attachments/assets/096feefd-9e4e-47cd-8e7a-d330fa473de8" />
 
 Nhật ký máy chủ cần thể hiện:
