@@ -71,37 +71,33 @@ Mã truy cập quản trị giả lập: 123456
 
 <img width="235" height="240" alt="image" src="https://github.com/user-attachments/assets/daa847a4-1eb8-4461-9ca6-b12f87c45f87" />
 
-### 8.2. Middleware ghi nhật ký
-
-![MiddlewareLogger](images/02_CodeMiddlewareLogger.png)
-
-### 8.7. Giao diện trang chủ
+### 8.2. Giao diện trang chủ
 
 <img width="1406" height="741" alt="image" src="https://github.com/user-attachments/assets/a8d126cc-c64e-4ba6-9260-0230b7439481" />
 
 <img width="1385" height="680" alt="image" src="https://github.com/user-attachments/assets/5fb4911e-1075-4c70-b5a0-5b230c6cd8a4" />
 
-### 8.8. Giao diện trang tin tức
+### 8.3. Giao diện trang tin tức
 
 <img width="1344" height="731" alt="image" src="https://github.com/user-attachments/assets/7316cc95-bca5-4b1b-99b7-2b152ebb544f" />
 
-### 8.9. Nhập mã truy cập quản trị
+### 8.4. Nhập mã truy cập quản trị
 
 <img width="696" height="221" alt="image" src="https://github.com/user-attachments/assets/e767a72b-1112-4896-a0af-2aa07dc0a606" />
 
-### 8.10. Truy cập quản trị thành công
+### 8.5. Truy cập quản trị thành công
 
 <img width="1402" height="639" alt="image" src="https://github.com/user-attachments/assets/dc4af718-3a0e-4040-9a05-a9ebedd6f01f" />
 
-### 8.11. Truy cập bị từ chối – HTTP 403
+### 8.6. Truy cập bị từ chối – HTTP 403
 
 <img width="1426" height="789" alt="image" src="https://github.com/user-attachments/assets/c1bf12a6-b5d2-480f-b32b-a308cfe55260" />
 
-### 8.12. Trang thống kê truy cập
+### 8.7. Trang thống kê truy cập
 
 <img width="1379" height="635" alt="image" src="https://github.com/user-attachments/assets/9b8dda50-a89b-476b-8601-2d62db7a839a" />
 
-### 8.13. Trang không tồn tại – HTTP 404
+### 8.8. Trang không tồn tại – HTTP 404
 
 <img width="1380" height="538" alt="image" src="https://github.com/user-attachments/assets/9f646670-b9e2-4303-81db-9697a10ca317" />
 
