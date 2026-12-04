@@ -73,17 +73,16 @@ Ghi nhận phản hồi và thực hiện cải tiến.
 
 ### Đường link ứng dụng
 
-- Render: https://nodejs-3-agkk.onrender.com
-
+- Render: https://nodejs-4-ve4m.onrender.com
+  
 ### Hình ảnh triển khai
 - Ảnh 5: Repository GitHub.
 
  <img width="1580" height="756" alt="image" src="https://github.com/user-attachments/assets/b11cefa1-ba71-41f2-be2f-1982c5fd9927" />
 
-
 - Ảnh 6: Render triển khai thành công.
 
-  <img width="1585" height="738" alt="image" src="https://github.com/user-attachments/assets/547a9167-f289-44a1-8b2d-f926630d3af7" />
+ <img width="1569" height="682" alt="image" src="https://github.com/user-attachments/assets/7782db0e-0a7f-4554-97a3-a33c6bc3bdf9" />
 
 ## 3. Cải tiến sản phẩm
 Cập nhật giao diện và chức năng dựa trên
