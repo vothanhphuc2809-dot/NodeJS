@@ -28,6 +28,7 @@ Khi xuất hiện dòng Server đang chạy tại http://localhost:3000 nghĩa l
 <img width="323" height="19" alt="image" src="https://github.com/user-attachments/assets/daca9b37-01f8-4706-bb3e-35c75b12a1ab" />
 
 3. Kết quả
+   
 Mở trình duyệt và truy cập http://localhost:3000.
 
 <img width="264" height="158" alt="image" src="https://github.com/user-attachments/assets/c36f8fdf-9c41-459e-bf9a-81c03febbe2f" />
