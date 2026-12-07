@@ -73,7 +73,7 @@ Ghi nhận phản hồi và thực hiện cải tiến.
 
 ### Đường link ứng dụng
 
-- Render: https://nodejs-4-ve4m.onrender.com
+- Render: https://nodejs-6-zdyj.onrender.com/books
   
 ### Hình ảnh triển khai
 - Ảnh 5: Repository GitHub.
