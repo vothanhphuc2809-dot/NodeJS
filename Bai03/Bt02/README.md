@@ -1,46 +1,72 @@
-BÀI 02: TẠO WEB SERVER VỚI NODE.JS
-1. Cách tạo file
-Mở Visual Studio Code.
+# BÀI 02 – XÂY DỰNG WEB SERVER BẰNG HTTP
 
-<img width="297" height="78" alt="image" src="https://github.com/user-attachments/assets/0d6acd43-9f83-41ef-9a12-ff38b5bb67a7" />
+## 1. Thông tin sinh viên
 
+- Họ và tên: Võ Thành Phúc
+- Mã sinh viên: CDCNTT18A22
+- Môn học: Lập trình Node.js
 
-Viết chương trình tạo Web Server bằng module http của Node.js.
-Lưu file lại.
-2. Cách chạy chương trình
-Mở Terminal trong VS Code.
-Di chuyển vào thư mục BAI3 bằng lệnh:
+## 2. Yêu cầu bài tập
 
-bash
+- Sử dụng module http tạo Web Server tại cổng 3000.
+- Route `/`: Hiển thị lời chào và mã sinh viên.
+- Route `/about`: Hiển thị thông tin giới thiệu bản thân.
+- Xử lý đường dẫn không tồn tại với HTTP 404.
 
+## 3. Cấu trúc thư mục
 
-<img width="239" height="23" alt="image" src="https://github.com/user-attachments/assets/a0dbde53-611a-4785-bd7f-0f163ea2262c" />
-
-Chạy chương trình bằng lệnh:
-bash
+<img width="204" height="105" alt="image" src="https://github.com/user-attachments/assets/999b8797-7728-47e0-83e3-2813c97b29a1" />
 
 
-<img width="310" height="23" alt="image" src="https://github.com/user-attachments/assets/3eaffe84-4250-4fda-bcc9-5b4b65f99d3b" />
+## 4. Lệnh chạy chương trình
+
+<img width="759" height="201" alt="image" src="https://github.com/user-attachments/assets/cbab0e1c-d056-43e4-9878-c5c351fe480e" />
 
 
-Khi xuất hiện dòng Server đang chạy tại http://localhost:3000 nghĩa là server đã khởi động thành công.
+## 5. Đường dẫn kiểm tra
 
-<img width="323" height="19" alt="image" src="https://github.com/user-attachments/assets/daca9b37-01f8-4706-bb3e-35c75b12a1ab" />
+| Đường dẫn | Chức năng | HTTP |
+|---|---|---|
+| http://localhost:3000 | Trang chủ | 200 |
+| http://localhost:3000/about | Giới thiệu bản thân | 200 |
+| http://localhost:3000/abc | Trang không tồn tại | 404 |
 
-3. Kết quả
-   
-Mở trình duyệt và truy cập http://localhost:3000.
+## 6. Hình ảnh minh chứng
 
-<img width="264" height="158" alt="image" src="https://github.com/user-attachments/assets/c36f8fdf-9c41-459e-bf9a-81c03febbe2f" />
+### 6.1. Cấu trúc thư mục
 
-Truy cập http://localhost:3000/about để xem thông tin giới thiệu bản thân.
+<img width="194" height="107" alt="image" src="https://github.com/user-attachments/assets/1f956c0a-feb3-46f4-a8e4-b8676c62897b" />
 
-<img width="319" height="218" alt="image" src="https://github.com/user-attachments/assets/439c978b-0e8d-48a1-94f5-840873addaa0" />
+### 6.2. Giao diện trang chủ
 
-Nếu truy cập đường dẫn không tồn tại, trang web hiển thị thông báo lỗi 404.
+<img width="1578" height="825" alt="image" src="https://github.com/user-attachments/assets/92f89eb2-271a-4d4b-9137-c43015bf4fa8" />
 
-<img width="425" height="115" alt="image" src="https://github.com/user-attachments/assets/37e05d88-76a4-46ab-bf14-6b664b68ed58" />
 
-4. Kết luận
+### 6.3. Giao diện giới thiệu bản thân
 
-Đã tạo và chạy thành công Web Server bằng Node.js. Biết cách xử lý yêu cầu từ trình duyệt và trả về nội dung HTML tương ứng.
+<img width="1585" height="816" alt="image" src="https://github.com/user-attachments/assets/96dfd4f4-e80f-436f-a194-c74c72e1421a" />
+
+
+### 6.4. Xử lý lỗi HTTP 404
+
+<img width="1587" height="808" alt="image" src="https://github.com/user-attachments/assets/285bc39b-4cb4-4ac8-b648-2b809b7eccb9" />
+
+
+### 6.5. Kết quả HTTP trên Terminal
+
+<img width="346" height="103" alt="image" src="https://github.com/user-attachments/assets/97df9b47-ccb5-46df-a3f7-95b25f479662" />
+
+
+## 7. Kết quả
+
+- Web Server được cấu hình tại cổng 3000.
+- Hiển thị lời chào và mã sinh viên.
+- Hiển thị thông tin giới thiệu bản thân.
+- Xử lý đường dẫn không tồn tại bằng HTTP 404.
+- Giao diện HTML/CSS có màu sắc và menu điều hướng.
+
+## 8. Kết luận
+
+Bài thực hành giúp hiểu cách sử dụng module http
+trong Node.js, xây dựng Web Server, xử lý đường dẫn
+và trả về mã trạng thái HTTP.
