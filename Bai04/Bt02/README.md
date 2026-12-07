@@ -111,12 +111,8 @@ Lệnh chạy chương trình :
 ## 4. Đường link ứng dụng
 
 - Localhost: http://localhost:3000/products
-- Free Host: Dán link Render tại đây.
-## 4. Link ứng dụng
-
-- Localhost: [http://localhost:3000/products](http://localhost:3000/products)
 - Free Host:  https://nodejs-1-27ll.onrender.com
-  
+
 ## 5. Kết luận
 
 Website TECH STORE đáp ứng đầy đủ 6 yêu cầu
