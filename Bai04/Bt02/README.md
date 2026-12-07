@@ -111,7 +111,7 @@ Lệnh chạy chương trình :
 ## 4. Đường link ứng dụng
 
 - Localhost: http://localhost:3000/products
-- Free Host:  https://nodejs-1-27ll.onrender.com
+- Free Host: https://nodejs-5-wi4g.onrender.com
 
 ## 5. Kết luận
 
