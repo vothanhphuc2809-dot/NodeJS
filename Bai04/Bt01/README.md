@@ -8,9 +8,9 @@
 - HTML, CSS
 - Visual Studio Code
 
-### Các lệnh thực hiện
+### lệnh chạy chương trình
 
-  <img width="565" height="595" alt="image" src="https://github.com/user-attachments/assets/82bc5b84-f531-4833-bc0d-33ce4198fa35" />
+ <img width="762" height="215" alt="image" src="https://github.com/user-attachments/assets/9c698f2c-b546-42ee-9177-387fba8b3a55" />
 
 
 ### Chức năng đã xây dựng
@@ -26,27 +26,30 @@
 
 - `localhost-home.png`: Trang chủ.
 
-  <img width="496" height="368" alt="image" src="https://github.com/user-attachments/assets/ff4fc225-1260-4fb4-96c1-44f000f5b043" />
+ <img width="1111" height="755" alt="image" src="https://github.com/user-attachments/assets/43007105-db44-44c9-a771-a62869846314" />
 
 - `localhost-about.png`: Trang giới thiệu.
 
- <img width="436" height="383" alt="image" src="https://github.com/user-attachments/assets/8c4b7d1d-967b-4b99-aff0-ef0ddda272ce" />
+ <img width="1597" height="822" alt="image" src="https://github.com/user-attachments/assets/8ae80ce8-d5aa-4af0-a57b-0bfd87084b83" />
 
 - `localhost-skills.png`: Trang kỹ năng.
 
- <img width="352" height="594" alt="image" src="https://github.com/user-attachments/assets/3ecb8d8e-69d3-45e9-aa5a-f341c8f9a46b" />
+<img width="1583" height="818" alt="image" src="https://github.com/user-attachments/assets/eaff4615-b97e-4d0d-adf0-1195aae54081" />
+
 
 - `localhost-hobbies.png`: Trang sở thích.
 
-  <img width="372" height="467" alt="image" src="https://github.com/user-attachments/assets/99fc3e0b-b1b0-4180-bf40-e5deeb31d661" />
+ <img width="1586" height="813" alt="image" src="https://github.com/user-attachments/assets/8a99323c-95d4-4616-b48e-dab030fbdb53" />
+
 
 - `localhost-contact.png`: Trang liên hệ.
 
-  <img width="416" height="370" alt="image" src="https://github.com/user-attachments/assets/f89c6c53-3a17-4556-8663-f937c6d87ec6" />
+ <img width="1583" height="824" alt="image" src="https://github.com/user-attachments/assets/7b67aa06-20fa-4ac5-9348-63c014ba3776" />
+
 
 - `localhost-404.png`: Trang lỗi 404.
 
-  <img width="445" height="365" alt="image" src="https://github.com/user-attachments/assets/62f51c64-52e0-4720-a6d4-6f7aa65057aa" />
+ <img width="1596" height="823" alt="image" src="https://github.com/user-attachments/assets/fe2ea137-302c-4127-9469-3f6947e11079" />
 
 
 ## 2. Khảo sát và triển khai Hosting
@@ -76,11 +79,12 @@ Các bước triển khai:
 
 ### Kết quả triển khai
 
-**Link ứng dụng: https://nodejs-y5no.onrender.com
+**Link ứng dụng: https://nodejs-9-k4zg.onrender.com/
 
 **Hình ảnh:
 
-<img width="1520" height="787" alt="image" src="https://github.com/user-attachments/assets/40901dd4-dd29-4a31-baf6-36240e27bb4f" />
+<img width="1580" height="743" alt="image" src="https://github.com/user-attachments/assets/a5ae6724-f226-4f42-b277-980862dcbebe" />
+
 
 
 
