@@ -57,6 +57,7 @@ http://localhost:3000
 
 <img width="294" height="168" alt="image" src="https://github.com/user-attachments/assets/a2380c3d-c48a-497f-b31e-abb36d2713b2" />
 
+
 <img width="519" height="610" alt="image" src="https://github.com/user-attachments/assets/97102431-556c-47b9-8048-c0e7da9319ba" />
 
 ### 5.4. Kiểm thử GET lấy danh sách công việc
