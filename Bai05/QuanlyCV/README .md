@@ -1,60 +1,147 @@
-# QUẢN LÝ CÔNG VIỆC (QuanlyCV)
+# QUẢN LÝ CÔNG VIỆC – QUANLYCV
 
 ## 1. Giới thiệu
-Xây dựng ứng dụng API quản lý công việc hằng ngày bằng Node.js và Express.js. Ứng dụng hỗ trợ các chức năng xem danh sách, xem chi tiết, thêm, cập nhật và xóa công việc.
 
-## 2. Chạy ứng dụng trên localhost
+Xây dựng hệ thống API quản lý các công việc hằng ngày bằng Node.js, Express.js và MongoDB.
 
-### Các lệnh thực hiện
+Mỗi công việc bao gồm:
+- Tiêu đề.
+- Mô tả.
+- Thời hạn.
+- Mức độ ưu tiên.
+- Trạng thái công việc.
 
-<img width="701" height="185" alt="image" src="https://github.com/user-attachments/assets/1b6bf7eb-e455-4ff9-9530-38ae635c6749" />
+## 2. Công nghệ sử dụng
 
-Truy cập và kiểm tra API:
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- Postman
+- GitHub
+- Render
 
-<img width="482" height="593" alt="image" src="https://github.com/user-attachments/assets/6d6cb2f1-f614-4262-b166-98aef8cd5dfa" />
+## 3. Cấu trúc thư mục
 
-<img width="436" height="201" alt="image" src="https://github.com/user-attachments/assets/8775b522-48b5-4b8a-83d4-2142cd8c8b3d" />
+<img width="352" height="452" alt="image" src="https://github.com/user-attachments/assets/f31ccafe-31ec-4b67-89f0-85d5e6e07983" />
 
-Sử dụng Postman để kiểm tra các phương thức GET, POST, PUT, DELETE.
+## 4. Các lệnh thực hiện
 
-### Hình ảnh minh chứng
+### Bước 1: Khởi tạo dự án
 
-1. Cài đặt và khởi tạo dự án:
+<img width="728" height="499" alt="image" src="https://github.com/user-attachments/assets/3e4f78e2-9b4e-4481-8baa-26f74608b69f" />
 
-<img width="729" height="363" alt="image" src="https://github.com/user-attachments/assets/ead03e4a-fd6c-4975-9c88-33a618eecbf2" />
+### Bước 2: Cài đặt Express và MongoDB
 
-2. cấu trúc thư mục dự án:
+<img width="800" height="309" alt="image" src="https://github.com/user-attachments/assets/67e3b3a5-e7a1-4d18-aa0c-1e82050d880c" />
 
-<img width="350" height="327" alt="image" src="https://github.com/user-attachments/assets/f4ad0a9b-b40d-4725-a3cd-b99dd8e393d6" />
+### Bước 3: Cài đặt Nodemon
 
-3. chạy ứng dụng trên localhost:
+<img width="797" height="291" alt="image" src="https://github.com/user-attachments/assets/54f31181-dd8e-48cb-979a-88f275122404" />
 
-<img width="460" height="524" alt="image" src="https://github.com/user-attachments/assets/810dd912-dcee-4583-9e4d-cf6a7b405b27" />
+### Bước 4: Khởi chạy ứng dụng
 
-<img width="362" height="201" alt="image" src="https://github.com/user-attachments/assets/48b27bf7-1c40-49d9-8e43-ebda82ce2f18" />
+<img width="711" height="174" alt="image" src="https://github.com/user-attachments/assets/f531a0fa-d0de-437d-b6dd-cff3c217d24f" />
+
+### Bước 5: Địa chỉ chạy ứng dụng
+
+http://localhost:3000
+
+## 5. Hình ảnh minh chứng trên localhost
+
+### 5.1. Cấu trúc thư mục dự án
+
+<img width="355" height="420" alt="image" src="https://github.com/user-attachments/assets/29695cbc-8f66-409b-84d2-7c3cc7ea5b2e" />
+
+### 5.2. Chạy ứng dụng trên localhost
+
+![Chạy localhost](images/03-localhost.png)
+
+### 5.4. Kiểm thử GET lấy danh sách công việc
+
+<img width="900" height="619" alt="image" src="https://github.com/user-attachments/assets/2d7f4005-1312-47a2-9b0e-72356e0804a4" />
 
 
-![Kiểm tra các API bằng Postman](images/04-postman.png)
+### 5.5 Kiểm thử GET Xem chi tiết công việc
 
-## 3. Triển khai trên Free Host
+<img width="884" height="610" alt="image" src="https://github.com/user-attachments/assets/ce9c1b92-3815-4d90-b7b9-c77b2d58a23b" />
 
-Sử dụng nền tảng Render để triển khai ứng dụng miễn phí.
+### 5.6. Kiểm thử POST thêm công việc
 
-- Repository: NodeJS
-- Root Directory: `Bai05/QuanlyCV`
-- Build Command: `npm install`
-- Start Command: `npm start`
+<img width="969" height="635" alt="image" src="https://github.com/user-attachments/assets/4027e238-a386-49e0-924f-fa32285b7e95" />
 
-Sau khi triển khai thành công, truy cập ứng dụng thông qua đường dẫn:
+### 5.7. Kiểm thử PUT cập nhật công việc
 
-**Link ứng dụng Render:** [Dán link Render tại đây]
+<img width="903" height="623" alt="image" src="https://github.com/user-attachments/assets/7f5f20af-762e-4908-8b63-8b0f58c3a533" />
 
-### Hình ảnh minh chứng
+### 5.8. Kiểm thử DELETE xóa công việc
 
-![Cấu hình triển khai Render](images/05-render-config.png)
+<img width="916" height="622" alt="image" src="https://github.com/user-attachments/assets/bf128ff2-6e7a-49f3-8b40-e7551a0c205d" />
 
-![Kết quả triển khai thành công](images/06-render-success.png)
+### 5.9. Kiểm thử GET lọc công việc đã hoàn thành
 
-## 4. Kết luận
+<img width="911" height="621" alt="image" src="https://github.com/user-attachments/assets/bc248106-97f6-4445-8021-7eb4565de746" />
 
-Hoàn thành ứng dụng quản lý công việc với đầy đủ chức năng API, chạy
+### 5.10. Kiểm thử GET lọc công việc ưu tiên cao
+
+<img width="907" height="611" alt="image" src="https://github.com/user-attachments/assets/39d62dbe-71c3-4ea5-a05f-8716661c56f4" />
+
+### 5.10. Kiểm thử dữ liệu không hợp lệ
+
+<img width="897" height="517" alt="image" src="https://github.com/user-attachments/assets/2907fb7d-8cd3-420a-b519-cb3e7ad56d82" />
+
+### 5.11. Kiểm tra dữ liệu MongoDB
+
+![MongoDB](images/10-mongodb.png)
+
+## 6. Danh sách API
+
+| Method | Endpoint | Chức năng |
+|---|---|---|
+| GET | /api/tasks | Lấy danh sách công việc |
+| GET | /api/tasks/:id | Xem chi tiết |
+| POST | /api/tasks | Thêm công việc |
+| PUT | /api/tasks/:id | Cập nhật công việc |
+| DELETE | /api/tasks/:id | Xóa công việc |
+| GET | /api/tasks?status=completed | Lọc theo trạng thái |
+| GET | /api/tasks?priority=high | Lọc ưu tiên cao |
+
+## 7. Các mã trạng thái HTTP
+
+- 200: Thành công.
+- 201: Tạo dữ liệu thành công.
+- 400: Dữ liệu không hợp lệ.
+- 404: Không tìm thấy dữ liệu.
+- 500: Lỗi máy chủ.
+
+## 8. Triển khai ứng dụng trên Render
+
+Ứng dụng sử dụng MongoDB Atlas để lưu trữ dữ liệu trực tuyến và Render để triển khai API.
+
+Các bước triển khai:
+
+1. Đưa mã nguồn lên GitHub.
+2. Tạo cơ sở dữ liệu MongoDB Atlas.
+3. Lấy chuỗi kết nối MongoDB.
+4. Tạo Web Service trên Render.
+5. Cấu hình biến môi trường MONGO_URI.
+6. Cấu hình lệnh cài đặt và khởi chạy.
+7. Deploy ứng dụng và kiểm tra API.
+
+### Link ứng dụng đã triển khai
+
+**Render URL:** DÁN_LINK_RENDER_THẬT_VÀO_ĐÂY
+
+**GitHub:** DÁN_LINK_GITHUB_THẬT_VÀO_ĐÂY
+
+### Ảnh minh chứng triển khai
+
+![Ứng dụng triển khai thành công trên Render](images/11-render.png)
+
+## 9. Kết luận
+
+Đã hoàn thành hệ thống API quản lý công việc bằng Node.js, Express.js và MongoDB.
+
+Các chức năng thêm, xem, cập nhật, xóa và lọc công việc đã được xây dựng. Các API được kiểm thử bằng Postman, bao gồm trường hợp dữ liệu hợp lệ và không hợp lệ.
+
+Ứng dụng đã được triển khai trên Render và lưu trữ mã nguồn trên GitHub.
