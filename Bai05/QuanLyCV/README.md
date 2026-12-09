@@ -106,7 +106,13 @@ Sử dụng Postman để kiểm tra các chức năng:
 - Thiết lập biến môi trường `MONGO_URI` bằng chuỗi kết nối MongoDB Atlas.
 - Triển khai và kiểm tra các API sau khi hoàn tất.
 
-**Link ứng dụng Render:** [Dán link ứng dụng tại đây]
+**Link ứng dụng Render: https://nodejs-10-arex.onrender.com
+
+ ## Hình ảnh minh họa : 
+ 
+ <img width="546" height="193" alt="image" src="https://github.com/user-attachments/assets/b5ff8a5e-7aa5-4d9b-b87c-7394c814c774" />
+
+ 
 
 ## 8. Kết quả đạt được
 
