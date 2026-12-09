@@ -53,9 +53,11 @@ http://localhost:3000
 
 <img width="355" height="420" alt="image" src="https://github.com/user-attachments/assets/29695cbc-8f66-409b-84d2-7c3cc7ea5b2e" />
 
-### 5.2. Chạy ứng dụng trên localhost
+### 5.2. Hình ảnh Chạy ứng dụng trên localhost
 
-![Chạy localhost](images/03-localhost.png)
+<img width="294" height="168" alt="image" src="https://github.com/user-attachments/assets/a2380c3d-c48a-497f-b31e-abb36d2713b2" />
+
+<img width="519" height="610" alt="image" src="https://github.com/user-attachments/assets/97102431-556c-47b9-8048-c0e7da9319ba" />
 
 ### 5.4. Kiểm thử GET lấy danh sách công việc
 
