@@ -96,7 +96,9 @@ http://localhost:3000
 
 ### 5.11. Kiểm tra dữ liệu MongoDB
 
-![MongoDB](images/10-mongodb.png)
+<img width="1202" height="424" alt="image" src="https://github.com/user-attachments/assets/4a898040-bc7e-420e-b172-5cc5a591f57c" />
+
+<img width="1205" height="407" alt="image" src="https://github.com/user-attachments/assets/0c4c09f1-f9f0-4ef3-8a40-9ced273f22a8" />
 
 ## 6. Danh sách API
 
