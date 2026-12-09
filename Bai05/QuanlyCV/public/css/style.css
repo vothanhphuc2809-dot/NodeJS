@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #263445;
+}
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.header {
+    background: linear-gradient(135deg, #142d4e, #2878bd);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    font-size: 35px;
+    letter-spacing: 3px;
+}
+
+.header p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 22px;
+}
+
+.form-box,
+.list-box,
+.edit-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #00000012;
+}
+
+h2 {
+    color: #205d91;
+    margin-bottom: 22px;
+}
+
+label {
+    display: block;
+    margin: 14px 0 7px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd5df;
+    border-radius: 6px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2878bd;
+}
+
+button,
+.btn-edit,
+.btn-reset {
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 13px;
+}
+
+.btn-add {
+    background: #2878bd;
+    color: white;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.btn-add:hover {
+    background: #15568e;
+}
+
+.search {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.search input {
+    flex: 1;
+    min-width: 0;
+}
+
+.search button {
+    background: #2878bd;
+    color: white;
+}
+
+.btn-reset {
+    background: #e1e7ee;
+    color: #263445;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th {
+    background: #eaf2fa;
+    color: #205d91;
+}
+
+th, td {
+    padding: 14px 10px;
+    border-bottom: 1px solid #e4e9ef;
+    text-align: left;
+}
+
+.actions {
+    display: flex;
+    gap: 6px;
+}
+
+.actions form {
+    display: inline;
+}
+
+.btn-edit {
+    background: #f3b942;
+    color: #222;
+}
+
+.btn-delete {
+    background: #dc4545;
+    color: white;
+}
+
+.total {
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+.empty {
+    text-align: center;
+    color: #888;
+    padding: 25px;
+}
+
+.edit-box {
+    max-width: 550px;
+    margin: auto;
+}
+
+.edit-box .btn-reset {
+    margin-top: 15px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    margin: 30px 0;
+    color: #778899;
+}
+
+@media (max-width: 850px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .search {
+        flex-wrap: wrap;
+    }
+}

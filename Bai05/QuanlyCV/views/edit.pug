@@ -1,0 +1,23 @@
+extends layout
+
+block content
+    .container
+        header.header
+            h1 PHONE BOOK
+            p CHỈNH SỬA THÔNG TIN LIÊN HỆ
+
+        .edit-box
+            h2 Cập nhật liên hệ
+
+            form(action="/contacts/update/" + contact._id method="POST")
+                label Họ và tên
+                input(type="text" name="name" value=contact.name required)
+
+                label Số điện thoại
+                input(type="tel" name="phone" value=contact.phone required)
+
+                label Email
+                input(type="email" name="email" value=contact.email required)
+
+                button.btn-add(type="submit") Lưu thay đổi
+                a.btn-reset(href="/contacts") Quay lại
